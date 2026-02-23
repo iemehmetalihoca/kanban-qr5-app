@@ -1,0 +1,23 @@
+{
+  "app": {
+    "title": "Adresleme – Kanban QR"
+  },
+  "items": [
+    {
+      "kanban_id": "KBN-2026-000483",
+      "sku": "OZMAYA-A",
+      "lot_no": "LOT123",
+      "eg": "EG-LOT123-A",
+      "prod_date": "2026-02-20",
+      "exp_date": "2026-05-20"
+    },
+    {
+      "kanban_id": "KBN-2026-000484",
+      "sku": "OZMAYA-A",
+      "lot_no": "LOT123",
+      "eg": "EG-LOT123-A",
+      "prod_date": "2026-02-20",
+      "exp_date": "2026-05-20"
+    }
+  ]
+}
